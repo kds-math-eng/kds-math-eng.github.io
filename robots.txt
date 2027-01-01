@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kds-math-eng.github.io/sitemap.xml
